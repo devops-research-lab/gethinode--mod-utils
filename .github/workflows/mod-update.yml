@@ -32,7 +32,7 @@ jobs:
 
         '
     - name: Create Pull Request
-      uses: gethinode-actions/create-pull-request@v6
+      uses: gethinode-actions/create-pull-request@v8
       with:
         token: ${{ secrets.HUGO_MOD_PR }}
         commit-message: 'fix: update Hugo module dependencies'
